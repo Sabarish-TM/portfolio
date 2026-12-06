@@ -718,6 +718,41 @@ section,
   background-color: var(--accent-color);
 }
 
+.skills .skill-group-title {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+}
+
+.skills .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 28px;
+}
+
+.skills .skill-tags span {
+  background: color-mix(in srgb, var(--accent-color), transparent 88%);
+  color: var(--heading-color);
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.resume .resume-project {
+  font-size: 16px;
+  font-weight: 700;
+  margin: 18px 0 6px;
+  color: var(--heading-color);
+}
+
+.resume .resume-meta {
+  margin-bottom: 8px;
+}
+
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
